@@ -7,9 +7,9 @@ Interactive tools to explore different stages of a MINFLUX measurement. Start wi
 <!-- explorers:start -->
 | Explorer | What you can investigate | Live app | Repository |
 | --- | --- | --- | --- |
-| MINFLUX Multinomial Explorer | How do photon counts across exposures affect a fitted emitter position, its bias and its spread? | Pending | [`minflux-multinomial-explorer`](https://zatyrus.github.io/minflux-multinomial-explorer/) |
-| MINFLUX TCP Geometry Explorer | Where does a target coordinate pattern give precise or direction-dependent localization, and how closely do simulated fits approach the bound? | [Open app](https://zatyrus.github.io/minflux-tcp-geometry-explorer/start.html) | [`minflux-tcp-geometry-explorer`](https://zatyrus.github.io/minflux-tcp-geometry-explorer/) |
-| MINFLUX Tracking Window Explorer | How do photon thresholds, diffusion and repeated tracking updates change which particles remain observable? | [Open app](https://zatyrus.github.io/minflux-tracking-window-explorer/start.html) | [`minflux-tracking-window-explorer`](https://zatyrus.github.io/minflux-tracking-window-explorer/) |
+| MINFLUX Multinomial Explorer | How do photon counts across exposures affect a fitted emitter position, its bias and its spread? | [Open app](https://zatyrus.github.io/minflux-multinomial-explorer/) | [`minflux-multinomial-explorer`](https://github.com/Zatyrus/minflux-multinomial-explorer) |
+| MINFLUX TCP Geometry Explorer | Where does a target coordinate pattern give precise or direction-dependent localization, and how closely do simulated fits approach the bound? | [Open app](https://zatyrus.github.io/minflux-tcp-geometry-explorer/) | [`minflux-tcp-geometry-explorer`](https://github.com/Zatyrus/minflux-tcp-geometry-explorer) |
+| MINFLUX Tracking Window Explorer | How do photon thresholds, diffusion and repeated tracking updates change which particles remain observable? | [Open app](https://zatyrus.github.io/minflux-tracking-window-explorer/) | [`minflux-tracking-window-explorer`](https://github.com/Zatyrus/minflux-tracking-window-explorer) |
 <!-- explorers:end -->
 
 **Open app** takes you to the running explorer. **Repository** takes you to its source, release downloads and issue tracker. A plain repository name is a suggested slug. A link appears when the maintainer records a published address.
